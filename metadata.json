@@ -1,0 +1,5 @@
+{
+  "name": "VibeVoice",
+  "description": "Convert your voice notes into perfectly styled messages for any platform.",
+  "requestFramePermissions": ["microphone"]
+}
